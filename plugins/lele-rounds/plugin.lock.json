@@ -1,11 +1,11 @@
 {
   "lock": 1,
   "id": "lele-rounds",
-  "version": "0.3.4",
+  "version": "0.4.2",
   "generator": "tools/plugin.mjs pack",
   "files": {
     "README.md": {
-      "sha256": "29ff24f2258ec7f5f43f6caa646bd6e6a119ac4eda42eaa1cf89ff33dcbdcf8a",
+      "sha256": "bcdb72cdacb5860d90581731ae491ac05862d5ee197684339dc6bdb6504e9e78",
       "bytes": 747
     },
     "data/feature.json": {
@@ -13,8 +13,8 @@
       "bytes": 104111
     },
     "plugin.json": {
-      "sha256": "4a7ba9e5e4ba4ef04072b8713d5f5462a003096dfa39059e2753eef439811d34",
-      "bytes": 761
+      "sha256": "69f56f62b34f39ce5f357be44cc4265277439d76791f74144bec146d7878c1a2",
+      "bytes": 802
     }
   },
   "spine": {}

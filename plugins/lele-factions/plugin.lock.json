@@ -1,11 +1,11 @@
 {
   "lock": 1,
   "id": "lele-factions",
-  "version": "0.3.4",
+  "version": "0.4.2",
   "generator": "tools/plugin.mjs pack",
   "files": {
     "README.md": {
-      "sha256": "9cfb78f82fde224a61ce977ab93042ed90c40c8b85a1d97f4de31400d0c8c11a",
+      "sha256": "1dddf37330b49cfd42e001f81478ce34e62af520d38f3e48840f250ac3cd6872",
       "bytes": 870
     },
     "data/feature.json": {
@@ -13,8 +13,8 @@
       "bytes": 649297
     },
     "plugin.json": {
-      "sha256": "3e76928d06d9bf91df87c2dfd99b4d3ccf2e39f93658cfc2682b18a6982b38d2",
-      "bytes": 775
+      "sha256": "59692e7f01c69c2c878dda168d525430ca0de91de101b11bf1affc374128cf1f",
+      "bytes": 816
     }
   },
   "spine": {}

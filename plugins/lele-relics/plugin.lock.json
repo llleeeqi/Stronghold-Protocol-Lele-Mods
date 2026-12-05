@@ -1,20 +1,20 @@
 {
   "lock": 1,
   "id": "lele-relics",
-  "version": "0.3.4",
+  "version": "0.4.2",
   "generator": "tools/plugin.mjs pack",
   "files": {
     "README.md": {
-      "sha256": "72c9d95b744802c4fbf5455de3118fe047443c0b09541c7730d156245d2bade8",
-      "bytes": 904
+      "sha256": "48e488e359567c23d1a394d3f9218db239b3c13cb90381341f22dc9b19893182",
+      "bytes": 902
     },
     "data/feature.json": {
       "sha256": "2a33c8c604ba155168904f63277cea5a0cdee5fd8d0cfa9d55a3699b88a59197",
       "bytes": 318
     },
     "plugin.json": {
-      "sha256": "3f3b9ed221eb6070089c474e137120aa24155670bf23d3da4b155fa97021eacd",
-      "bytes": 742
+      "sha256": "90574f639d6b3072bd3f1f8af5c8b8ad928ad25b29078831b594acb1096100dc",
+      "bytes": 783
     }
   },
   "spine": {}

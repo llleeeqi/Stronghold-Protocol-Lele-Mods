@@ -1,11 +1,11 @@
 {
   "lock": 1,
   "id": "lele-damage",
-  "version": "0.3.4",
+  "version": "0.4.2",
   "generator": "tools/plugin.mjs pack",
   "files": {
     "README.md": {
-      "sha256": "bd52ab1c41cf5d6479e1722e543451e399820ea84d6b0b98a3839f4f1c02c5c7",
+      "sha256": "85f0b6eb647c2a0e0ea9dbb377c0e1046962b9a43092a5e6cdf3fad4422a1196",
       "bytes": 724
     },
     "data/feature.json": {
@@ -13,8 +13,8 @@
       "bytes": 318
     },
     "plugin.json": {
-      "sha256": "b8d4068508fea08f7f66ee4c3e09874f650037acf4c86e3427aa16f780083f09",
-      "bytes": 729
+      "sha256": "1db5d75faa5acd49929781c72ab76c1fa2188023324e20b3dc905ecaabe4abb0",
+      "bytes": 770
     }
   },
   "spine": {}

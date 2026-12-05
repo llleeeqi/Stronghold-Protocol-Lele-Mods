@@ -1,19 +1,19 @@
-# 部署、更新与回退（0.3.3）
+# 部署、更新与回退（0.4.2）
 
 首次部署建议交给 Agent，先读 README、AGENTS.md 和 [插件兼容边界](PLUGINS.md)。需要 Git、Python 3、Docker Compose；Windows 可用 WSL。复制 `.env.example` 为 `.env`，设置端口和资源限制，保留已有 Compose 项目名与其他服务配置。
 
 ```bash
-bash scripts/stage.sh --name plugins-033
-bash scripts/activate.sh plugins-033
+bash scripts/stage.sh --name plugins-042
+bash scripts/activate.sh plugins-042
 ```
 
-stage 在独立目录获取 upstream.lock.json 固定的官方 0.3.3，检查并应用宿主补丁，安装锁文件依赖。历史数据生成器只为准备素材使用；下载完成后恢复官方原版基线，写入 Lele API 1 标记，再安装、严格检查和打包八个插件。最终检查成功才写 READY，不改变运行中的服务。
+stage 在独立目录获取 upstream.lock.json 固定的官方 0.4.2，检查并应用宿主补丁，安装锁文件依赖。历史数据生成器只为准备素材使用；下载完成后恢复官方原版基线，写入 Lele API 1 标记，再安装、严格检查和打包八个插件。最终检查成功才写 READY，不改变运行中的服务。
 
 ```bash
 bash scripts/stage.sh --source /abs/clean-upstream --assets-from /abs/old-runtime --name update-001
 ```
 
-干净 source 的 HEAD 必须等于固定上游 SHA。素材使用普通复制，不能用会修改旧版本的硬链接。构建内存默认768MiB，可用 BUILD_MEMORY=1g 调整。Compose运行限制由 .env 设置；构建限制与运行限制独立。
+干净 source 的 HEAD 必须等于固定上游 SHA。素材使用普通复制，不能用会修改旧版本的硬链接。如有官方同版本完整包，可将解包目录作为 `--assets-from`，并加 `--release-assets` 保留发行版场景、特效和素材索引，再补齐插件素材。构建内存默认768MiB，可用 BUILD_MEMORY=1g 调整。Compose运行限制由 .env 设置；构建限制与运行限制独立。
 
 仅检查补丁和插件、不下载素材：`bash scripts/verify-patches.sh /abs/clean-upstream`。该命令安装依赖并准备检查候选，没有 READY，不能直接上线；随后可执行 `bash scripts/test.sh /abs/check/source`。检查围绕插件组合、房间内容校验、重连和相关界面，不重复全量测试。
 

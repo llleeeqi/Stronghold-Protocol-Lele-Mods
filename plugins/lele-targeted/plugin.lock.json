@@ -1,11 +1,11 @@
 {
   "lock": 1,
   "id": "lele-targeted",
-  "version": "0.3.4",
+  "version": "0.4.2",
   "generator": "tools/plugin.mjs pack",
   "files": {
     "README.md": {
-      "sha256": "f3029b351ddd40207e0c454aeef4a9fe9b88e5fcbf99e1bda355bb9a1db75db8",
+      "sha256": "64b4de08e7fcc267b40fa3a39ff3a40953b0d656d3da03d51ce5a540e79dcae7",
       "bytes": 764
     },
     "data/feature.json": {
@@ -13,8 +13,8 @@
       "bytes": 324
     },
     "plugin.json": {
-      "sha256": "a81589114c0e2d1e46813ce4366b4824f844806a1470f774cc99fd4dc4f0c171",
-      "bytes": 767
+      "sha256": "9eecf1529229f192dcf442d6d85da8a12e2a3658bcefa7daae1de5152cb07f71",
+      "bytes": 808
     }
   },
   "spine": {}

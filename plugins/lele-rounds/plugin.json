@@ -3,8 +3,11 @@
   "manifest": 2,
   "id": "lele-rounds",
   "name": "额外 4 回合",
-  "version": "0.3.4",
-  "app": ">=0.3.0 <0.4.0",
+  "version": "0.4.2",
+  "app": ">=0.4.2 <0.5.0",
+  "versions": [
+    "act2autochess"
+  ],
   "api": 1,
   "class": "content",
   "scope": [
@@ -16,7 +19,7 @@
   "credits": [],
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/llleeeqi/Stronghold-Protocol-Lele-Mods",
-  "description": "整合适配：llleeeqi。常规14→18，短单人9→13；常规Boss仍在最终回合；隐藏Boss保留原版触发条件，常规模式满足后进入第19回合。 需要本仓库0.3.3宿主适配；原版宿主会拒绝加载，不会以残缺玩法开局。",
+  "description": "整合适配：llleeeqi。常规14→18，短单人9→13；常规Boss仍在最终回合；隐藏Boss保留原版触发条件，常规模式满足后进入第19回合。 需要本仓库0.4.2宿主适配；原版宿主会拒绝加载，不会以残缺玩法开局。",
   "permissions": [
     "data.patch"
   ],

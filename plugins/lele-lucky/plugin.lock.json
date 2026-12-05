@@ -1,11 +1,11 @@
 {
   "lock": 1,
   "id": "lele-lucky",
-  "version": "0.3.4",
+  "version": "0.4.2",
   "generator": "tools/plugin.mjs pack",
   "files": {
     "README.md": {
-      "sha256": "b85f8abc0aa72c516f5e667cbf740126f304df6916bb23cc0452082aca40fcca",
+      "sha256": "30d4e5cc24c88b1b94a2f3bfc6002aa7fe7c75f509ba5262362570cb01b4f666",
       "bytes": 705
     },
     "data/feature.json": {
@@ -13,8 +13,8 @@
       "bytes": 315
     },
     "plugin.json": {
-      "sha256": "7fc6daec7efdb7d9a7e0e87530d3b50fe766b3f07687461a4d0dd7c33dbff3b1",
-      "bytes": 713
+      "sha256": "fcd32066c6e0aaf6b1fadc06a6b0f1b9f6d89c22af6a175e5bc0eb004c9133f3",
+      "bytes": 754
     }
   },
   "spine": {}

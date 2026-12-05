@@ -1,11 +1,11 @@
 {
   "lock": 1,
   "id": "lele-operators",
-  "version": "0.3.4",
+  "version": "0.4.2",
   "generator": "tools/plugin.mjs pack",
   "files": {
     "README.md": {
-      "sha256": "a4e420ce00f161263bd2606099dad441d93207ef78c8531142513346f23d7a3e",
+      "sha256": "30a004d893beb8447e2da813e56e03a92d8468eafe4b27e317d8e987f6915991",
       "bytes": 741
     },
     "data/feature.json": {
@@ -13,8 +13,8 @@
       "bytes": 199791
     },
     "plugin.json": {
-      "sha256": "b2eb4dcfe3c29a54e94739faeb1a4572459219a6fd2c727f10303732148853d1",
-      "bytes": 746
+      "sha256": "309f64ac6fe51c494c64beffe9cc4a8f60223936872ebe58b5e2949e67da0d79",
+      "bytes": 787
     }
   },
   "spine": {}
